@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application id="d798b101c4a84552b90eb745311ad2ae" type="watch-app" name="@Strings.AppName" entry="ExitToApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="6.0.0" version="1.0.0">
+    <iq:products>
+      <iq:product id="fenix847mm"/>
+    </iq:products>
+    <iq:permissions>
+      <iq:uses-permission id="Communications"/>
+      <iq:uses-permission id="PersistedContent"/>
+    </iq:permissions>
+    <iq:languages>
+      <iq:language>eng</iq:language>
+    </iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>
